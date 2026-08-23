@@ -1,4 +1,5 @@
 from typing import Annotated
+
 from pydantic import AfterValidator, BaseModel, TypeAdapter
 
 from config import UserConfig

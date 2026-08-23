@@ -1,5 +1,6 @@
 import os
 from urllib.parse import urljoin
+
 from dotenv import load_dotenv
 
 from schemas.config import ApiConfig, RequestConfig

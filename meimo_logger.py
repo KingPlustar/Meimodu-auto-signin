@@ -1,13 +1,12 @@
-from email import message
 import logging
 import os
-from typing import override
+from typing import ClassVar, override
 
 
 class ColorFormatter(logging.Formatter):
     """控制台专用的彩色Formatter"""
     
-    COLOR_CODES = {
+    COLOR_CODES: ClassVar[dict[int, str]] = {
         logging.INFO: '\033[92m',     # 绿色
         logging.WARNING: '\033[93m',  # 黄色
         logging.ERROR: '\033[91m',    # 红色
