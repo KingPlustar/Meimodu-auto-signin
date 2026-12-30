@@ -63,3 +63,4 @@ if __name__ == "__main__":
     except Exception:
         meimo.logger.exception("程序执行异常终止，可能是程序已过时！")
         sys.exit(1)
+
